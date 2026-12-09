@@ -25,7 +25,7 @@ repositories {
 }
 
 dependencies {
-    implementation "com.adarshr:test-logger:$testLoggerVersion"
+    runtimeOnly "com.adarshr:gradle-test-logger-plugin:$testLoggerVersion"
 }
 
 gradlePlugin {
